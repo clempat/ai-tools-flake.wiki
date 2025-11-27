@@ -1,6 +1,8 @@
 ## Claude:
 
 ### Disable by default
+`~/.claude/settings.json`
+
 ```json title=~/.claude/settings.json
   "disabledMcpjsonServers": [
     "atlassian",
@@ -16,7 +18,9 @@
 ```
 
 ### Enable per agent, example:
-```md title=ui-engineer.md
+`~/.claude/agents/ui-engineer.md`
+
+```md title=~/.claude/agents/ui-engineer.md
 ---
 name: ui-engineer
 description: |
@@ -31,6 +35,8 @@ color: cyan
 ## Opencode
 
 ### Disable by default
+`~/.config/opencode/config.json`
+
 ```json title=~/.config/opencode/config.json
 "tools": {
     "atlassian*": false,
@@ -46,6 +52,8 @@ color: cyan
 ```
 
 ### Enable per agent
+`~/.config/opencode/agent/ui-engineer.md`
+
 ```md title=~/.config/opencode/agent/ui-engineer.md
 ---
 description: UI/UX engineer specializing in component design, accessibility, responsive layouts, and design systems. Focuses on user experience and visual polish.
